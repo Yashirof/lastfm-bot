@@ -1,0 +1,11 @@
+{
+  "name": "lastfm-bot",
+  "version": "2.0.0",
+  "description": "Mostra no chat da Twitch a música que está tocando no Last.fm",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=20.12" },
+  "scripts": { "start": "node src/index.js", "test": "node --test" },
+  "dependencies": { "tmi.js": "^1.8.5" }
+}
